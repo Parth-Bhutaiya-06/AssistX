@@ -1,0 +1,7 @@
+2026-08-02 23:19:41,118 | INFO | USER='hi' | BOT='Hi there! I'm here to help you with your questions.' | CONFIDENCE=100.0
+2026-08-02 23:19:52,747 | INFO | USER='my order status' | BOT='Please provide your Order ID so I can help you check the latest status of your order.' | CONFIDENCE=100.0
+2026-08-02 23:20:01,505 | INFO | USER='123456' | BOT='Sorry, I don't have that information yet. Please contact customer support if your issue is urgent.' | CONFIDENCE=0.0
+2026-08-02 23:20:16,023 | INFO | USER='about refund' | BOT='Most refunds are credited to the original payment method within the standard processing period.' | CONFIDENCE=100.0
+2026-08-02 23:20:54,785 | INFO | USER='when can i get my order' | BOT='Most refunds are credited to the original payment method within the standard processing period.' | CONFIDENCE=59.07
+2026-08-02 23:21:54,956 | INFO | USER='"I placed an order 5 days ago but I haven't received any update, can you check what's happening?"' | BOT='Delivery time depends on your location and shipping method. Most orders arrive within the estimated delivery window shown during checkout.' | CONFIDENCE=46.05
+2026-08-02 23:22:08,600 | INFO | USER='"My order says delivered but I never received the package. What should I do?"' | BOT='We'll be happy to help you with delivery updates. Please provide your Order ID.' | CONFIDENCE=57.1

@@ -5,3 +5,9 @@
 2026-08-02 23:20:54,785 | INFO | USER='when can i get my order' | BOT='Most refunds are credited to the original payment method within the standard processing period.' | CONFIDENCE=59.07
 2026-08-02 23:21:54,956 | INFO | USER='"I placed an order 5 days ago but I haven't received any update, can you check what's happening?"' | BOT='Delivery time depends on your location and shipping method. Most orders arrive within the estimated delivery window shown during checkout.' | CONFIDENCE=46.05
 2026-08-02 23:22:08,600 | INFO | USER='"My order says delivered but I never received the package. What should I do?"' | BOT='We'll be happy to help you with delivery updates. Please provide your Order ID.' | CONFIDENCE=57.1
+2026-08-02 23:45:30,894 | INFO | USER='hi' | BOT='Hello! Welcome to our customer support. How can I assist you today?' | CONFIDENCE=100.0
+2026-08-02 23:45:38,639 | INFO | USER='order' | BOT='For order-related questions, please provide your Order ID or registered email address.' | CONFIDENCE=100.0
+2026-08-02 23:45:52,576 | INFO | USER='order id : xyz' | BOT='You can track your order using your tracking number. Share it with me and I'll assist you further.' | CONFIDENCE=56.38
+2026-08-02 23:46:05,344 | INFO | USER='12365479' | BOT='I couldn't find an answer to your question. Could you provide more details?' | CONFIDENCE=0.0
+2026-08-02 23:46:24,543 | INFO | USER='tracking number: 123456' | BOT='Tracking information is available once your order has been shipped.' | CONFIDENCE=100.0
+2026-08-02 23:49:01,153 | INFO | USER='hi' | BOT='Hello! Feel free to ask me anything about your order, account, or our services.' | CONFIDENCE=100.0
